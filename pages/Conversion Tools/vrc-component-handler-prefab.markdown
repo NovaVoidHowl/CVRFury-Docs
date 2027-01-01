@@ -11,8 +11,8 @@ nav_order: 2
 CVRFury includes native stubs for all VRC and VRCFury components, meaning VRC components such as PhysBones,
 PhysBoneColliders, Contacts, and VRC Constraints can exist in your scene without causing script errors.
 
-Rather than a separate prefab conversion step, conversion is now done directly on each component via buttons
-in the component inspector.
+You can convert supported components individually from their inspectors or together with the
+[Component Mass Converter](/conversion-tools/component-mass-converter).
 
 ### Validator
 
@@ -40,8 +40,7 @@ jump straight to the component that needs attention.
 
 ### Per-Component Conversion
 
-Each VRC component in the inspector has conversion buttons directly on it. Click the relevant button to
-convert that component to its CVR equivalent in place.
+Use the conversion controls on a supported VRC component in the Inspector to convert it.
 
 <div align="left">
   <img
@@ -50,14 +49,15 @@ convert that component to its CVR equivalent in place.
   >
 </div>
 
-The following conversions are available:
+The available conversions are listed below.
 
 - VRC Contact Sender → CVR Pointer
 - VRC Contact Receiver → CVR Trigger
 - VRC Constraints → Unity Constraints
+- VRC PhysBone Collider → Dynamic Bone, MagicaCloth 1, or MagicaCloth 2 colliders
 
-VRC PhysBone and VRC PhysBone Collider components currently show a remove option only. Conversion support for
-these may be added in a future update.
+PhysBone Collider targets depend on the installed physics packages. VRC PhysBone components have a remove option and
+need to be set up separately in your chosen physics system.
 
 {: .info-no-title }
 

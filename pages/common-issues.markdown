@@ -47,8 +47,13 @@ ensure you have pressed the `Create Controller` followed by the `Attach created 
 > with updated CCKs to your controller by hand.\
 > The best way to add in custom layers is via use of a DSU with a FullController Module
 
-### Magica Cloth 2 Support script error
+### Legacy MagicaCloth 2 scripts
 
-I you get a script error related to `CVRFuryMagicaCloth2Config.cs`, please use the remove option next to its entry in
-the Tool Setup window, install magica cloth 2 from the unity store and then click the install option again  in the Tool
-Setup window, this should resolve the issue.
+In CVRFury 0.259.1-alpha, the Module Installer Core handles restoring MagicaCloth 2 settings during avatar builds.
+If you see an error mentioning `CVRFuryMagicaCloth2Config.cs` after upgrading, check that
+`CVRFuryModuleInstaller_Core.cs` is version 0.60.0 or later in `NVH → CVRFury → Tool Setup → App Components`.
+
+After Unity reloads with the updated installer, CVRFury moves the unused legacy `CVRFuryMagicaCloth2Config.cs` and
+`CVRFuryMagicaCloth2ConfigEditor.cs` files to the Trash and clears their scripting define symbols for the active build
+target. If a scene, prefab, or asset still references the backup component, CVRFury keeps the scripts and logs a warning
+in the Unity Console so those settings remain available.

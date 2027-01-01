@@ -40,7 +40,7 @@ ______________________________________________________________________
 
 Currently supported/validated software versions:
 
-- ChilloutVR CCK version `4.0.0`
+- ChilloutVR CCK version `4.0.4`
 - VRCFury version (for data import) `1.909.0`
 - Unity `2022.3.58f1`
 

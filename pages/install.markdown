@@ -16,7 +16,6 @@ Please download and install from the official unity site\
 [Manual Downloads Page Link](https://unity.com/releases/editor/whats-new/2022.3.58f1#installs)\
 [Unity Hub Link](unityhub://2022.3.58f1/ed7f6eacb62e)
 
-
 ### Git
 
 Git is needed to install the project package via the unity package manager, please download from the official
@@ -46,12 +45,19 @@ Note the following should be auto installed to the project by adding this packag
 
 The script should then be ready to configure via `NVH -> CVRFury -> Tool Setup`.
 
-{: .info-no-title }
+Open the `App Components` tab in Tool Setup and install the required components.
 
-> <img src="assets/images/icons/info.512x512.png" alt="warning" width="25" height="25"> \
-> Recommendation is to install all app components from the Tool Setup menu to enable all possible features\
-> The exception to this being the `CVRFuryMagicaCloth2Config` option, please don't add this unless you have
-> Magica Cloth 2 In the project
+### Upgrading an existing project
+
+After updating to CVRFury 0.259.1-alpha, update `CVRFuryModuleInstaller_Core.cs` to version 0.60.0 or later in
+`NVH → CVRFury → Tool Setup → App Components`. If you previously installed the MagicaCloth 2 helper, see
+[Legacy MagicaCloth 2 scripts](/common-issues#legacy-magicacloth-2-scripts).
+
+### Optional physics packages
+
+Install Dynamic Bone, MagicaCloth 1, or MagicaCloth 2 in Unity to use that package's colliders. CVRFury detects the
+installed packages automatically for [Avatar Body Colliders](/components/avatar-body-colliders) and
+[VRC component conversion](/conversion-tools/vrc-component-handler).
 
 ## Core Update Manager
 
