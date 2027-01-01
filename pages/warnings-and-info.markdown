@@ -36,10 +36,9 @@ Note attempting conversion of such a prefab may result in missing components dep
 
 ______________________________________________________________________
 
-## Things that are not included
+## PhysBone compatibility
 
-The following are not features of this project, you will need to handle the following conversions by hand,
-or find a tool that can do them
+CVRFury can convert VRC PhysBone Collider components to Dynamic Bone, MagicaCloth 1, or MagicaCloth 2 colliders when
+the corresponding package is installed. See [VRC Component Handling](/conversion-tools/vrc-component-handler).
 
-- PhysBone to Dynamic Bone conversion
-- PhysBone to Magica Cloth (1 or 2) conversion
+The VRC PhysBone component itself still needs to be manually replaced separately by your chosen physics system.
